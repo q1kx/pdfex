@@ -1,0 +1,10 @@
+pymupdf>=1.24
+pymupdf4llm>=0.0.17
+pdfplumber>=0.11
+pdfminer.six>=20231228
+marker-pdf>=1.0
+docling>=2.0
+nougat-ocr>=0.1.17
+tqdm>=4.66
+pandas>=2.0
+tabulate>=0.9
